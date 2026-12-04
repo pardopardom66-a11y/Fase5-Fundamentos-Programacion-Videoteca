@@ -1,6 +1,6 @@
 # Matriz con informacion de las peliculas
 # Nombre del estudiante:Mary Alexandra Pardo Pardo
-# Grupo: 2204
+# Grupo: 324
 # Programa: Ingenieria de Sistemas
 # Codigo Fuente: autoria propia
 
