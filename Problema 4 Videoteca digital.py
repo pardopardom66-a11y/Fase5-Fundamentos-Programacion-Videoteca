@@ -21,16 +21,20 @@ anio_limite = 2020
 # Funcion para contar los titulos que cumplen los criterios
 def contar_peliculas(matriz, calificacion, anio):
     contador = 0
-
+    peliculas_encontradas = [] # Agrega esta linea
     for pelicula in matriz:
         if pelicula[2] >= calificacion and pelicula[1] >= anio:
             contador = contador + 1
+            peliculas_encontradas.append(pelicula[0])
 
-    return contador
+    return contador,peliculas_encontradas
 
 # Llamar a la funcion
-total = contar_peliculas(peliculas, calificacion_minima, anio_limite)
+total, peliculas_encontradas = contar_peliculas(peliculas, calificacion_minima, anio_limite)
 
 # Mostrar el resultado
 print("Cantidad de peliculas que cumplen los criterios:", total)
 
+print("peliculas encontradas:")
+for nombre in peliculas_encontradas:
+    print("-", nombre)
